@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+
+    <string-array name="operaciones_array">
+        <item>+</item>
+        <item>-</item>
+        <item>*</item>
+        <item>/</item>
+    </string-array>
+</resources>
+
